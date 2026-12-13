@@ -4,7 +4,7 @@ int mySqrt(int x) {
 
     long small = 1;
     long large = x;
-    long result = 1;
+    long result = 0;
 
 
     while(small<=large){
